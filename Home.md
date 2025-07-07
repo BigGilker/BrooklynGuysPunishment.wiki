@@ -1,1 +1,1 @@
-Welcome to the BrooklynGuysPunishment wiki!
+Welcome to the Brooklyn Guy's Punishment Changelog

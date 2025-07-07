@@ -1,6 +1,6 @@
 Version Alpha - Initial home page created, Prison & Torture. Both unnamed at the time but barebones was created, white background with Brooklyn Guy png and gif on their respectful pages, no music played.
 
-Version Beta - Fleshed out Prison and Torture. Graveyard, Chef Pee Pee's Reliquary, and the Cinema Centre were created. Music added on all pages except the library.
+Version Beta - Fleshed out Prison and Torture. Graveyard, Chef Pee Pee's Reliquary, and the Cinema Centre created. Music added on all pages except the library.
 
 Version 1.0 - Couch page, Marvin's Mind, and the Dungeon created. As well as added favicon to all of the new and previous pages.
 

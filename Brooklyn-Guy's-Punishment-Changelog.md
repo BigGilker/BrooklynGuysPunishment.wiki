@@ -9,3 +9,5 @@ Version 1.1 - Hotfix to the Pain.mp4 and JeffySpankDisplay.mp4 where they both h
 Version 1.2 - Hotfix to Chef Pee Pee's Reliquary where the case-sensitive language coding was incorrect when trying to play DearGod.mp3.
 
 Version 2.0 - Added the Wastelands page, as well as Junior's heart.
+
+Version 2.1 - Hotfix to Couch where the background music would not play at all, resulting in a 404 error upon inspection. Conclusion: yet another case-sensitive issue I overlooked while coding.

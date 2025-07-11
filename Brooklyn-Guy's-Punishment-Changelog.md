@@ -7,3 +7,5 @@ Version 1.0 - Couch page, Marvin's Mind, and the Dungeon created. As well as add
 Version 1.1 - Hotfix to the Pain.mp4 and JeffySpankDisplay.mp4 where they both had a variable that clashed with one another, causing JeffySpankDisplay to be off center and mess up the Graveyard page.
 
 Version 1.2 - Hotfix to Chef Pee Pee's Reliquary where the case-sensitive language coding was incorrect when trying to play DearGod.mp3.
+
+Version 2.0 - Added the Wastelands page, as well as Junior's heart.
